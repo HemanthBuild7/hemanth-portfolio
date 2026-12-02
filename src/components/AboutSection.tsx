@@ -60,7 +60,7 @@ const JOBS: Job[] = [
     companyBg: 'linear-gradient(135deg, #B91C1C, #DC2626)',
     location: 'India',
     role: 'Data Scientist',
-    period: 'Feb 2021 – Jul 2023',
+    period: 'Feb 2022 – Jul 2023',
     current: false,
     bullets: [
       "Built a recommendation system in Python and TensorFlow using collaborative filtering and deep embeddings to match health plan members with in-network providers and care management programs, raising member engagement from 3.2% to 3.9%.",
